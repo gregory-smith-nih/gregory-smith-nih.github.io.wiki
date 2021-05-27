@@ -1,5 +1,4 @@
-# es-fun - elastic search fun
-
+# Header?
 ## Set up ElasticSearch 6.8.1
 * Directions: https://www.elastic.co/blog/getting-started-with-elasticsearch-security
 * Install Java 8 Runtime: https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html
