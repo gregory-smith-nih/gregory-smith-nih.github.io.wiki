@@ -118,7 +118,7 @@
 
 <a name="prefix-length"/>PREFIX_LENGTH => "prefix-length": [INT](#int)
 
-<a name="query-string"/>QUERY_STRING => "query": Text, number, boolean value or date to match against [FIELD](#field) [^](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)
+<a name="query-string"/>QUERY_STRING => "query": Text, number, boolean value or date to match against [FIELD](#field) [^_^](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax)
 
 <a name="rewrite-parameter"/>REWRITE_PARAMETER => "constant-score" | "constant-score-boolean" | "scoring-boolean" | "top-terms-blended-freqs-[N](#n)" | "top-terms-boost-[N](#n)" | "top-terms-[N](#n)" | 
 
