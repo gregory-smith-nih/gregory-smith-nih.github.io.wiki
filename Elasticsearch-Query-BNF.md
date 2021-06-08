@@ -1,6 +1,4 @@
-# Elasticsearch Query DSL Cheat Sheet
-
-
+# Elasticsearch DSL Cheat Sheet
 
 ## QUERIES
 
@@ -18,9 +16,7 @@
 
 <a name="specialized-queries"/>SPECIALIZED_QUERIES =>  [DISTANCE_FEATURE_QUERY](#distance-feature-query) | [MORE_LIKE_THIS_QUERY](#more-like-this-query) | [PERCOLATE_QUERY](#percolate-query) | [RANK_FEATURE_QUERY](#rank-feature-query) | [SCRIPT_QUERY](#script-query) | [SCRIPT_SCORE_QUERY](#script-score-query) | [WRAPPER_QUERY](#wrapper-query) | [PINNED_QUERY](#pinned-query)
 
-
-
-## FULL_TEXT_QUERIES]
+## FULL_TEXT_QUERIES
 
 <a name="full-text-queries"/>FULL_TEXT_QUERIES => [INTERVALS_QUERY](#intervals-query) | [MATCH_QUERY](#match-query) | [MATCH_BOOL_PREFIX_QUERY](#match-bool-prefix-query) | [MATCH_PHRASE_QUERY](#match-phrase-query) | [MATCH_PHRASE_PREFIX_QUERY](#match-phrase-prefix-query) | [MULTI_MATCH_QUERY](#multi-match-query) | [COMBINED_FIELDS_QUERY](#combined-fields-query) | [QUERY_STRING_QUERY](#query-string-query) | [SIMPLE_QUERY_STRING_QUERY](#simple-query-string-query)
 
@@ -52,8 +48,6 @@
 
 <a name="simple-query-string-query"/>SIMPLE_QUERY_STRING_QUERY => "simple-query-string": [QUERY_STRING](#query-string)* | [FIELDS](#fields) | [DEFAULT_OPERATOR](#default-operator) | [ALL_FIELDS](#all-fields) | [ANALYZE_WILDCARD](#analyze-wildcard) | [ANALYZER](#analyzer) | [AUTO_GENERATE_SYNONYMS_PHRASE_QUERY](#auto-generate-synonyms-phrase-query) | [FLAGS](#flags) | [FUZZY_MAX_EXPANSIONS](#fuzzy-max-expansions) | [FUZZY_PREFIX_LENGTH](#fuzzy-prefix-length) | [FUZZY_TRANSPOSITIONS](#fuzzy-transpositions) | [LENIENT](#lenient) | [MINIMUM_SHOULD_MATCH](#minimum-should-match) | [QUOTE_FIELD_SUFFIX](#quote-field-suffix) | 
 
-
-
 ## INTERVAL_RULES
 
 <a name="interval-rules"/>INTERVAL_RULES => [MATCH_RULE](#match-rule) | [PREFIX_RULE](#prefix-rule) | [WILDCARD_RULE](#wildcard-rule) | [FUZZY_RULE](#fuzzy-rule) | [ALL_OF_RULE](#all-of-rule) | [ANY_OF_RULE](#any-of-rule)
@@ -71,8 +65,6 @@
 <a name="any-of-rule"/>ANY_OF_RULE => "any-of: { [INTERVAL_LIST](#interval-list)*, [FILTER](#filter) }
 
 <a name="filter-rule"/>FILTER_RULE => "filter": { [AFTER](#after), [BEFORE](#before), [CONTAINED_BY](#contained-by), [CONTAINING](#containing), [NOT_CONTAINED_BY](#not-contained-by), [NOT_CONTAINING](#not-containing), [NOT_OVERLAPPING](#not-overlapping), [OVERLAPPING](#overlapping), [SCRIPT](#script) }
-
-
 
 ## SEARCH TERMS
 
